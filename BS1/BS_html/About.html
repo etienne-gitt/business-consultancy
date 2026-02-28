@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <?php 
+    require 'db_connect.php';
+    session_start();
+
+    $username= $_SESSION["username"];
+?>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="..\BS_css\about.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+
+<body>
+    <div classs="container">
+        <h1>Our Story: Driven by Passion, Defined by Results</h1>
+        <p>For over a decade, we've been dedicated to delivering innovative solutions. We believe in the power of
+            collaboration and are committed to helping our clients succeed.</p>
+    </div>
+    <div class="container1">
+        <div class="mission">
+            <h3>Our Mission</h3>
+            <p>To empower businesses with innovative digital solutions that drive growth and create lasting value.</p>
+        </div>
+        <div class="vision">
+            <h3>Our Vision</h3>
+            <p>To be the most trusted and sought-after partner for businesses seeking to navigate the complexities of
+                the modern market.</p>
+        </div>
+    </div>
+    <div class="values-section">
+        <div class="container2">
+            <h3>Our Core Values</h3>
+            <div class="item-card">
+                <div class="item">
+                    <i class="fas fa-handshake"></i>
+                    <h4>Integrity</h4>
+                    <p>We operate with honesty, transparency, and a commitment to doing what's right for our clients.
+                    </p>
+                </div>
+                <div class="item">
+                    <i class="fas fa-lightbulb"></i>
+                    <h4>Innovation</h4>
+                    <p>We constantly seek new solutions and creative approaches to solve complex business challenges.
+                    </p>
+                </div>
+                <div class="item">
+                    <i class="fas fa-users"></i>
+                    <h4>Collaboration</h4>
+                    <p>We work as a team, both internally and with our clients, to achieve shared goals.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
